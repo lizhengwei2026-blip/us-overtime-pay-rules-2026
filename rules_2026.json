@@ -1,0 +1,19 @@
+{
+  "effective_year": 2026,
+  "federal_flsa": {
+    "weekly_threshold_hours": 40,
+    "multiplier": 1.5,
+    "holiday_mandatory_ot_private_sector": false,
+    "notes": "FLSA requires 1.5x regular rate for non-exempt hours over 40 in a workweek; federal holidays do not automatically mandate premium pay for private employers."
+  },
+  "california_daily_rules": {
+    "daily_1_5x_after_hours": 8,
+    "daily_2_0x_after_hours": 12,
+    "weekly_1_5x_after_hours": 40,
+    "seventh_consecutive_day_1_5x_first_hours": 8,
+    "seventh_consecutive_day_2_0x_after_hours": 8
+  },
+  "weighted_average_blended_rate": {
+    "formula": "regular_rate = total_straight_time_earnings / total_hours_worked; overtime_premium = 0.5 * regular_rate * overtime_hours"
+  }
+}
