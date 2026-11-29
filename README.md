@@ -1,5 +1,8 @@
 # US Overtime Pay Rules & Reference Formulas (2026)
 
+[![NoLogin Verified](https://nologin.tools/badges/flat.svg)](https://nologin.tools/badge/timehalf-com "Verified by NoLoginTools.org")
+
+
 A lightweight, zero-dependency Python reference library and JSON specification for calculating US non-exempt overtime pay under **FLSA**, **California daily/double-time statutes**, and **weighted average (blended rate) multi-rate payroll**.
 
 Interactive browser calculators built on these rules are available at **[TimeHalf](https://timehalf.com/)**.
